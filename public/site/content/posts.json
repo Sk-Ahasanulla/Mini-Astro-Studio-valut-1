@@ -1,13 +1,13 @@
 [
   {
     "id": "P-01",
-    "title": "Welcome to the New Spring Semester",
-    "slug": "welcome-spring-semester",
+    "title": "Welcome to the New Spring Semester (Edited)",
+    "slug": "welcome-spring-semester-edited",
     "date": "2026-12-26",
     "category": "Campus News",
     "coverImage": "",
-    "excerpt": "Our spring term begins with updated science labs, new library hours, and guided campus tours for new families.",
-    "body": "We are excited to welcome returning students and new families for the upcoming spring semester.\n\nThis term features extended afternoon hours at the central library, fresh equipment in our robotics lab, and weekly study clinics led by faculty mentors. Please check the Notice Board for registration deadlines and orientation dates.",
+    "excerpt": "Our spring term begins with updated science labs, new library hours, and guided campus tours for new families. (Edited)",
+    "body": "We are excited to welcome returning students and new families for the upcoming spring semester.\n\nThis term features extended afternoon hours at the central library, fresh equipment in our robotics lab, and weekly study clinics led by faculty mentors. Please check the Notice Board for registration deadlines and orientation dates. (Edited)",
     "published": true
   },
   {
