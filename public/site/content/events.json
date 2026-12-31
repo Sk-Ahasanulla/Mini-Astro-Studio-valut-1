@@ -1,5 +1,13 @@
 [
   {
+    "id": "E-04",
+    "title": "test enent 1",
+    "location": "school",
+    "summary": "Short Summary 2026-12-24 → 2026-12-30 · Main Auditorium\nStudent teams showcase live science projects, solar models, and simple robotics demos for families.",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-28"
+  },
+  {
     "id": "E-01",
     "title": "Winter Science & Robotics Fair",
     "location": "Main Auditorium",
